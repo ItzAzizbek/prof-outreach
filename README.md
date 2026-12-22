@@ -71,3 +71,7 @@ in Settings. Live emails go out automatically with no review.
 ```bash
 .venv/bin/python -m unittest discover -s tests -t .
 ```
+
+## License
+
+[MIT](LICENSE)
