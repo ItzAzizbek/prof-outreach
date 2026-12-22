@@ -4,6 +4,9 @@ A local web app that finds professors at the universities you choose, in the fie
 you choose, checks each one on the web, writes a personal email, sends it from your
 Gmail, and follows up until they answer.
 
+**[Try the demo](https://itzazizbek.github.io/prof-outreach/)**. It runs the real interface with made-up
+professors, and it can't send email.
+
 ## How it works
 
 1. **Find.** [OpenAlex](https://openalex.org) (a free research database) lists researchers
@@ -71,6 +74,11 @@ in Settings. Live emails go out automatically with no review.
 ```bash
 .venv/bin/python -m unittest discover -s tests -t .
 ```
+
+## Demo
+
+`python3 demo/build.py` builds the static demo into `_site/`. It's served from the
+`gh-pages` branch.
 
 ## License
 
